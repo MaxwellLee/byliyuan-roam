@@ -9,7 +9,7 @@
 <meta property="og:title" content="检测器说99%准确，阳性就有99%概率吗？ · 认知漫游">
 <meta property="og:description" content="通过十万件产品的交互式检测表，调整缺陷率、灵敏度和特异度，算出一次阳性真正代表什么。">
 <link rel="icon" href="../mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../site.css">
+<style>*{box-sizing:border-box}:root{--paper:#faf9f4;--ink:#192728;--dim:#586460;--line:#d5d7cc;--red:#d8421e;--orange:#e54a21;--green:#116457;--serif:"Source Han Serif SC","Noto Serif CJK SC","Songti SC",STZhongsong,"\534e\6587\4e2d\5b8b","Noto Serif SC",SimSun,serif;--mono:"SFMono-Regular",Consolas,monospace;scroll-behavior:smooth;scroll-padding-top:30px}body{background:var(--paper);margin:0;color:var(--ink);font-family:Inter,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;-webkit-font-smoothing:antialiased}button,input,a{color:inherit;font:inherit;-webkit-tap-highlight-color:transparent}button{border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}button:disabled{cursor:default}a{text-decoration:none}a:hover,button:not(:disabled):hover{color:var(--red)}:focus-visible{outline:3px solid #247583;outline-offset:4px}[hidden]{display:none!important}.defs{position:absolute;width:0;height:0;overflow:hidden}.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;vertical-align:middle}.wrap{width:min(1216px,89%);margin-inline:auto}.top,.brand,.top nav,.top button,footer,.dialogTop,.month,.quizTop,.quizStatus{display:flex;align-items:center}.top{height:88px;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-size:23px;letter-spacing:.04em;font-weight:750;gap:11px}.brand img{transition:transform .5s}.brand:hover img{transform:rotate(45deg)}.top nav{gap:28px;font-size:15px}.today{color:var(--dim)}.top button{gap:10px;min-height:42px}#calendar{font:500 16px var(--mono);letter-spacing:.015em}.down{width:15px;height:15px}#random{border-radius:24px;padding:0 19px;border:1px solid #9ea59d;font-weight:500}#random:hover{border-color:currentColor}footer{border-top:1px solid var(--line);padding-block:26px 44px;color:var(--dim);font-size:14px;justify-content:space-between}#archive{width:min(400px,92vw);border:1px solid var(--line);border-radius:14px;background:var(--paper);color:inherit;padding:24px;box-shadow:0 12px 60px #0d1e251c;max-height:85dvh}#archive::backdrop{background:#14242766;backdrop-filter:blur(4px)}.dialogTop,.month,.quizTop{justify-content:space-between}.dialogTop{font-size:20px;padding-bottom:8px;border-bottom:1px solid var(--line)}#archive button{width:38px;height:38px;font-size:20px}.month{margin:8px 0}#archive button:disabled{opacity:.25}#grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;place-items:center;font:15px var(--mono)}#grid small{color:var(--dim);margin-bottom:6px}#grid span,#grid a{color:#777f7b;width:100%;height:36px;display:grid;place-items:center}#grid a{background:#f3ddcc;color:#973810;font-weight:700;border-radius:6px}#grid [aria-current],#grid a:hover{background:var(--red);color:#fff}#entries{margin-top:18px;max-height:20vh;overflow:auto}#entries a{border-top:1px solid var(--line);padding:10px 4px;display:block;font-size:15px}#notice{position:fixed;bottom:30px;left:50%;transform:translate(-50%);background:var(--ink);color:#fff;border-radius:8px;font-size:15px;line-height:1.65;z-index:10;padding:12px 18px;width:max-content;max-width:90%}.chap{display:grid;grid-template-columns:1fr minmax(0,740px) 1fr;gap:4%;border-top:1px solid var(--line);padding:64px 0 76px}.chap .index{display:flex;flex-direction:column;gap:10px;align-items:flex-start;font-size:15px;font-weight:600}.index span,.figure-label{font:600 13px var(--mono);letter-spacing:.09em;color:var(--red)}.index span{font-size:16px}h1,h2,h3,p,figure{margin:0}h2{font:700 clamp(28px,2.45vw,38px)/1.5 var(--serif);letter-spacing:.01em;text-wrap:pretty}.prose{font-size:18px;line-height:1.98;letter-spacing:.015em;overflow-wrap:break-word}.prose p{margin-top:1.1em}.prose strong{font-weight:700}.prose sup{font:600 13px var(--mono);color:var(--red);margin-left:3px}.prose sup a{padding:4px 2px}.prose sup a:hover{text-decoration:underline}.prose details{margin-top:28px;border:1px solid var(--line);border-radius:6px;padding:12px 20px;background:#f2f2ea;font-size:16px}.prose details p{margin:6px 0 10px}summary{cursor:pointer;font-weight:600}details[open] summary{color:var(--green)}.quizStatus{gap:16px;font-size:15px;color:var(--dim)}#again{color:var(--red);text-decoration:underline;text-underline-offset:4px}.question{padding:28px 0;border-bottom:1px solid var(--line)}.question h3{font-weight:600;font-size:18px;line-height:1.75;margin-bottom:16px}.answers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.answers button{display:flex;align-items:center;font-size:16px;padding:13px 16px;border:1px solid #bfc4b9;border-radius:6px;gap:14px;text-align:left}.answers button span{font-size:14px;font-family:var(--mono);color:var(--dim)}.answers button:not(:disabled):hover{border-color:currentColor}.answers .correct{border-color:var(--green);color:var(--green);background:#e1eee7}.answers .wrong{border-color:var(--red);color:#ad351c;background:#fcebe4}.feedback,#advice{font-size:16px;line-height:1.8;margin-top:16px}.feedback strong{color:var(--red)}.right .feedback strong{color:var(--green)}#score{font-variant-numeric:tabular-nums}#quiz .private{font-size:14px;color:var(--dim);margin-top:20px}.biblio{padding-block:48px}.sources{padding:0;list-style:none;margin:0;counter-reset:source}.sources li{position:relative;counter-increment:source;padding:0 0 18px 34px;line-height:1.55}.sources li:before{content:"[" counter(source) "]";position:absolute;left:0;top:3px;color:var(--red);font:15px var(--mono)}.sources li:target{background:#faedd8}.sources a{font-weight:600;font-size:16px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#b2b8af}.sources a:after{content:" \2197";font-size:15px;color:var(--red)}.sources small{display:block;font-size:14px;color:var(--dim);margin-top:4px}@media(max-width:1060px){.chap{grid-template-columns:minmax(100px,1fr) minmax(0,740px);gap:30px}}@media(max-width:800px){.wrap{width:90%}.top{height:72px}.brand{font-size:20px;gap:7px}.brand img{width:33px;height:33px}.chap{display:block;padding:42px 0 50px}.chap .index{flex-direction:row;margin-bottom:14px;font-size:14px;align-items:baseline}.prose{font-size:17px;line-height:1.9}.top nav{gap:16px}.answers button{font-size:15px;gap:8px;padding:12px}}@media(max-width:600px){.top{height:64px}.top nav{gap:10px}.brand{font-size:17px;white-space:nowrap;gap:6px}.brand img{width:29px;height:29px}.today{display:none}#calendar{font-size:14px;gap:6px;letter-spacing:0}#calendar .icon{width:17px}#calendar .down{width:12px}#random{padding:0;width:36px;min-height:36px;justify-content:center}#random .icon{width:18px}#random span{display:none}.quizTop{flex-wrap:wrap;gap:12px}.quizStatus{font-size:14px}.answers{grid-template-columns:1fr;gap:9px}.answers button{gap:18px;padding:12px 16px}.question h3{font-size:17px}h2{font-size:26px}.prose details{padding:11px 14px}.sources li{padding-left:30px}.sources a{overflow-wrap:anywhere}}@media(max-width:355px){#calendar .down{display:none}.top nav{gap:7px}.brand{font-size:16px}}@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:after,*:before{transition:none!important;animation:none!important}}</style>
 <style>.bayesHero{padding:44px 0 63px}
 .bayesKicker{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;color:#586460;letter-spacing:.05em}
 .bayesKicker span{font:700 14px var(--mono);color:var(--red);letter-spacing:.08em}
@@ -223,7 +223,83 @@
 </dialog>
 <div role="status" id="notice" hidden></div>
 <script type="application/json" id="catalog">[{"date":"2026-12-23","no":"001","title":"剪断绳子，重物会往哪走？","desc":"先剪断一根承重绳，再封闭一条城市捷径。用弹簧、砝码和通勤时间，亲手试出布雷斯悖论成立的条件。","subjects":"物理学 × 博弈论","topics":["布雷斯悖论","弹簧串并联","交通网络的用户均衡","局部激励与系统表现"]},{"date":"2026-12-26","no":"002","title":"一条消息，接力五位听众还剩多少真？","desc":"在互动的记忆接力里，调整听众的记忆容量和传播目的，看时间、地点、重点与故事感怎样取舍。","subjects":"认知心理学 × 信息论 × 教育传播","topics":["记忆重构","选择性信息压缩","率失真权衡","事实与情绪的传播"]},{"date":"2026-12-27","no":"003","title":"检测器说99%准确，阳性就有99%概率吗？","desc":"通过十万件产品的交互式检测表，调整缺陷率、灵敏度和特异度，算出一次阳性真正代表什么。","subjects":"概率统计 × 工程质检","topics":["条件概率","贝叶斯更新","基率与阳性预测值","灵敏度和特异度"]}]</script>
-<script src="../site.js"></script>
+<script>(()=>{
+const $=q=>document.querySelector(q);
+const {date,base}=document.documentElement.dataset;
+const list=JSON.parse($('#catalog').textContent);
+const months=[...new Set(list.map(d=>d.date.slice(0,7)))];
+const url=d=>base+d.date+'/';
+const now=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const time=$('#calendar time');
+time.textContent=date.replaceAll('-','.');
+let mi=months.indexOf(date.slice(0,7)),timer;
+function notify(s){
+ $('#notice').textContent=s;$('#notice').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('#notice').hidden=true,3200);
+}
+if(list.at(-1).date!==now && now>list.at(-1).date) $('.today').textContent='最新';
+$('#random').onclick=()=>{
+ const opts=list.filter(x=>x.date!==date);
+ if(!opts.length)return notify('今天是第一篇。第二篇上线后，就可以随机漫游了。');
+ location.assign(url(opts[Math.floor(Math.random()*opts.length)]));
+};
+const modal=$('#archive');
+$('#calendar').onclick=()=>{mi=months.indexOf(date.slice(0,7));monthView();modal.showModal()};
+$('#closeDialog').onclick=()=>modal.close();
+modal.onclick=e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
+$('#prev').onclick=()=>{mi--;monthView()};
+$('#next').onclick=()=>{mi++;monthView()};
+function monthView(){
+ const [y,m]=months[mi].split('-').map(Number),data=list.filter(d=>d.date.startsWith(months[mi]));
+ $('#prev').disabled=mi<=0;$('#next').disabled=mi>=months.length-1;
+ $('#month').textContent=y+' 年 '+m+' 月';
+ const grid=$('#grid'),entries=$('#entries');
+ grid.innerHTML=Array.from('一二三四五六日',d=>'<small>'+d+'</small>').join('');
+ for(let i=0;i<(new Date(y,m-1,1).getDay()+6)%7;i++)grid.append(document.createElement('span'));
+ for(let n=1;n<=new Date(y,m,0).getDate();n++){
+ const d=data.find(x=>+x.date.slice(-2)===n),el=document.createElement(d?'a':'span');el.textContent=n;
+ if(d){el.href=url(d);el.title=d.title;el.setAttribute('aria-label',d.date+' '+d.title);if(d.date===date)el.setAttribute('aria-current','page')}
+ grid.append(el);
+ }
+ entries.replaceChildren();
+ for(const d of [...data].reverse()){
+ const a=document.createElement('a');a.href=url(d);a.textContent=d.date.slice(-2)+' 日　'+d.title;entries.append(a);
+ }
+}
+const key='roam:v1:'+date,qs=[...document.querySelectorAll('.question')];
+let saved={};
+try{saved=JSON.parse(localStorage.getItem(key))||{}}catch{}
+function persist(){try{localStorage.setItem(key,JSON.stringify(saved))}catch{}}
+function score(){
+ const val=qs.filter(q=>q.classList.contains('done'));
+ const right=val.filter(q=>q.classList.contains('right')).length;
+ $('#score').textContent='已答 '+val.length+' / 3'+(val.length?'　答对 '+right+' 题':'');
+ $('#again').hidden=!val.length;
+ if($('#advice'))$('#advice').textContent=val.length===3?(right===3?$('#advice').dataset.pass:$('#advice').dataset.retry):'';
+}
+qs.forEach((q,i)=>{
+ const opts=[...q.querySelectorAll('button')],answer=Number(q.dataset.answer);
+ const feedback=q.querySelector('.feedback');
+ function pick(index){
+ const ok=index===answer;
+ q.classList.add('done');q.classList.toggle('right',ok);
+ opts.forEach((b,j)=>{b.classList.toggle('correct',j===answer);b.classList.toggle('wrong',!ok&&index===j);b.setAttribute('aria-pressed',j===index?'true':'false');b.disabled=true});
+ feedback.querySelector('strong').textContent=ok?'答对了。':'正确答案是 '+String.fromCharCode(65+answer)+'。';
+ feedback.hidden=false;
+ saved[i]=index;persist();score();
+ }
+ opts.forEach((b,j)=>b.onclick=()=>pick(j));
+ if(Number.isInteger(saved[i])&&opts[saved[i]])pick(saved[i]);
+});
+$('#again').onclick=()=>{
+ saved={};persist();
+ qs.forEach(q=>{
+ q.classList.remove('done','right');q.querySelector('.feedback').hidden=true;
+ q.querySelectorAll('button').forEach(b=>{b.classList.remove('correct','wrong');b.disabled=false;b.setAttribute('aria-pressed','false')});
+ });
+ score();$('#quiz').scrollIntoView({block:'start'});
+};
+score();
+})();</script>
 <script>(()=>{
 const $=s=>document.querySelector(s),N=100000,fmt=new Intl.NumberFormat('zh-CN');
 const prevalence=$('#prevalence'),sens=$('#sensitivity'),spec=$('#specificity');
